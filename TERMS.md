@@ -1,6 +1,6 @@
 # Glacier Terms of Use
 
-Version 1.0, 14 December 2026
+Version 1.0, 14 December 2026. The Portuguese version, shown in Glacier, prevails if there is any difference.
 
 1. **Licence.** Glacier is free to download, install and use, for personal or professional purposes. You may not sell it, pass off a modified copy as Glacier, or remove its notices. The source code stays the property of its author.
 2. **Third-party components.** Glacier is built on Chromium and Electron and includes other open-source software. Those components keep their own licences, which prevail over these terms. The list ships with Glacier (Settings, About). Where a licence entitles you to source code, it is available at the address shown in that list.

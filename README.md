@@ -19,7 +19,7 @@
 
 The installer does not have a code-signing certificate yet, so Windows SmartScreen shows a warning. Choose **More info**, then **Run anyway**. To check your download, compare its SHA-256 with the one in the release notes.
 
-Windows 10 or 11, 64-bit. The interface is in European Portuguese.
+Windows 10 or 11, 64-bit.
 
 ## What you get
 
@@ -28,7 +28,12 @@ Windows 10 or 11, 64-bit. The interface is in European Portuguese.
 - **Tabs your way:** groups, vertical tabs, split view and workspaces.
 - **Dark mode for every site**, and a reader view.
 - **Passwords** encrypted on your PC, with strong suggestions and leak checks.
+- **Your language:** English, Spanish, French, German and European Portuguese. Glacier follows Windows, and you can change it in Settings.
 - **No accounts, no telemetry, no ads.**
+
+| | |
+|---|---|
+| ![Main menu](assets/main-menu.png) | ![Ad blocker](assets/ad-blocker.png) |
 
 ## Updates
 

@@ -1,0 +1,25 @@
+name: Report a problem
+description: Something in Glacier does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out passwords, email addresses and private links.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Site, if it happens on a specific one
+  - type: input
+    id: version
+    attributes:
+      label: Glacier version
+      description: In Settings, About Glacier.
+    validations:
+      required: true

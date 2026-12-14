@@ -1,6 +1,6 @@
 # Glacier Privacy Policy
 
-Version 1.0, 14 December 2026
+Version 1.0, 14 December 2026. The Portuguese version, shown in Glacier, prevails if there is any difference.
 
 **In short:** Glacier has no accounts, no telemetry, no advertising and no servers of its own. Its author does not receive your history, passwords, bookmarks, searches or error reports.
 
