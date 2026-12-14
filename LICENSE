@@ -1,0 +1,12 @@
+Glacier
+Copyright (c) 2026 the author of Glacier. All rights reserved.
+
+You may download, install and use the official Glacier releases free of charge,
+for personal or professional use, under the Terms of Use (legal/TERMS.md).
+
+No permission is granted to copy, modify, publish, distribute or sell the source
+code of Glacier, or modified versions of it, without written permission.
+
+Third-party components keep their own licences, which prevail over this one for
+those components. They are listed in ui/licencas.txt and in the files
+LICENSES.chromium.html and LICENSE.electron.txt installed with Glacier.
