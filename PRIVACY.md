@@ -19,6 +19,7 @@ These services receive what any internet connection reveals (your IP address, th
 | You search | The search engine you chose | Your search | Change the engine |
 | You type in the address bar | The search engine you chose | What you type, to get suggestions. Never in private tabs | Settings, Search |
 | You type the name of a site you have visited | That site | Nothing but a connection, made ready so the page opens faster. Never in private tabs | Settings, Search |
+| You point at a link within the same site | That site | The same as when you open the page, so it opens faster. Never in private tabs | Settings, Performance |
 | Ad blocker lists are updated (every 2 days) | The hosts of the filter lists (GitHub, jsDelivr, EasyList, AdGuard and others) | Nothing about you or the sites you visit | Turn the blocker off |
 | Dangerous-site lists are updated (every 12 hours) | malware-filter.gitlab.io | Nothing about the sites you visit. The check happens on your computer | Settings, Privacy |
 | Update check (on start and every 6 hours) | The GitHub page where Glacier is published | Nothing about you | Settings, About |

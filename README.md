@@ -6,13 +6,15 @@
 
 <p align="center"><b>Fast by nature. Private by design. Yours by default.</b></p>
 
-<p align="center">A browser for Windows, built on Chromium.</p>
+<p align="center">A browser for Windows and Mac, built on Chromium.</p>
 
-<p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a></p>
+<p align="center"><a href="../../releases/latest"><b>Download for Windows or Mac</b></a></p>
 
 ![Glacier, new tab](assets/new-tab.png)
 
 ## Install
+
+### Windows
 
 1. Download `Glacier-Setup-<version>.exe` from the [latest release](../../releases/latest).
 2. Run it and follow the setup assistant.
@@ -21,14 +23,20 @@ The installer does not have a code-signing certificate yet, so Windows SmartScre
 
 Windows 10 or 11, 64-bit.
 
+### Mac
+
+1. Download the `.dmg` from the same page: `arm64` for Apple silicon (M1 or later), `x64` for Intel.
+2. Open it and drag Glacier to Applications.
+3. Glacier is not notarized by Apple yet, so macOS blocks the first launch. Open **System Settings, Privacy & Security** and choose **Open Anyway**.
+
 ## What you get
 
 - **Ad and tracker blocker** built in, with a per-site pause.
 - **Chrome Web Store extensions.**
 - **Tabs your way:** groups, vertical tabs, split view and workspaces.
 - **Dark mode for every site**, and a reader view.
-- **Passwords** encrypted on your PC, with strong suggestions and leak checks.
-- **Your language:** English, Spanish, French, German and European Portuguese. Glacier follows Windows, and you can change it in Settings.
+- **Passwords** encrypted on your computer, with strong suggestions, leak checks and import from other browsers.
+- **Your language:** English, Spanish, French, German and European Portuguese. Glacier follows your system, and you can change it in Settings.
 - **No accounts, no telemetry, no ads.**
 
 | | |
