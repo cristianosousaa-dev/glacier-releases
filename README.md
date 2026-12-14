@@ -39,7 +39,7 @@ Windows 10 or 11, 64-bit.
 
 Glacier downloads updates in the background and installs them when you restart it. Your tabs, bookmarks, passwords and settings stay. Every update is sealed with Glacier's own key, and Glacier refuses anything else.
 
-Uninstalling Glacier deletes its data from your PC.
+When you uninstall Glacier, it asks what to delete: history and bookmarks, passwords, settings or site data. Anything you keep is there again if you reinstall.
 
 ## Help and legal
 

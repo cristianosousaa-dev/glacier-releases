@@ -7,7 +7,7 @@ Version 1.0, 14 December 2026. The Portuguese version, shown in Glacier, prevail
 ## What stays on your computer
 History, bookmarks, tabs, downloads, settings, cookies, site data and extensions are stored in your Windows user folder. Saved passwords, addresses and cards are also encrypted with a key protected by your Windows account; card security codes are never stored. Error reports are written to a local file and never sent.
 
-You can delete any of this in Settings, Privacy. Uninstalling Glacier deletes all of it.
+You can delete any of this in Settings, Privacy. When you uninstall Glacier, you choose what is deleted and what stays on the computer.
 
 ## When Glacier contacts other services
 These services receive what any internet connection reveals (your IP address, the time and the browser version) plus what is listed. Each one applies its own privacy policy.
@@ -15,8 +15,10 @@ These services receive what any internet connection reveals (your IP address, th
 | When | Who is contacted | What is sent | Turn it off |
 |---|---|---|---|
 | You visit a site | That site, and whatever it embeds | What any browser sends | |
+| You open Glacier, or press the home button | The start page, which is Google until you change it | What any browser sends | Settings, General |
 | You search | The search engine you chose | Your search | Change the engine |
 | You type in the address bar | The search engine you chose | What you type, to get suggestions. Never in private tabs | Settings, Search |
+| You type the name of a site you have visited | That site | Nothing but a connection, made ready so the page opens faster. Never in private tabs | Settings, Search |
 | Ad blocker lists are updated (every 2 days) | The hosts of the filter lists (GitHub, jsDelivr, EasyList, AdGuard and others) | Nothing about you or the sites you visit | Turn the blocker off |
 | Dangerous-site lists are updated (every 12 hours) | malware-filter.gitlab.io | Nothing about the sites you visit. The check happens on your computer | Settings, Privacy |
 | Update check (on start and every 6 hours) | The GitHub page where Glacier is published | Nothing about you | Settings, About |
