@@ -6,15 +6,13 @@
 
 <p align="center"><b>Fast by nature. Private by design. Yours by default.</b></p>
 
-<p align="center">A browser for Windows and Mac, built on Chromium.</p>
+<p align="center">A browser for Windows, built on Chromium.</p>
 
-<p align="center"><a href="../../releases/latest"><b>Download for Windows or Mac</b></a></p>
+<p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a></p>
 
 ![Glacier, new tab](assets/new-tab.png)
 
 ## Install
-
-### Windows
 
 1. Download `Glacier-Setup-<version>.exe` from the [latest release](../../releases/latest).
 2. Run it and follow the setup assistant.
@@ -22,12 +20,6 @@
 The installer does not have a code-signing certificate yet, so Windows SmartScreen shows a warning. Choose **More info**, then **Run anyway**. To check your download, compare its SHA-256 with the one in the release notes.
 
 Windows 10 or 11, 64-bit.
-
-### Mac
-
-1. Download the `.dmg` from the same page: `arm64` for Apple silicon (M1 or later), `x64` for Intel.
-2. Open it and drag Glacier to Applications.
-3. Glacier is not notarized by Apple yet, so macOS blocks the first launch. Open **System Settings, Privacy & Security** and choose **Open Anyway**.
 
 ## What you get
 
